@@ -31,4 +31,4 @@ You can go through each layer respectively and test on a local machine before de
 
 ---
 
-#### Next topic: [01. The Response](01.-The-Response.md)
+#### Next topic: [01. The Response](01.-The-Response)
