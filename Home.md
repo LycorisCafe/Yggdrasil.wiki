@@ -11,7 +11,7 @@ This wiki has four major layers.
 1. The Response (Responses for client requests)
 2. Available Data Objects (List of available data objects)
 3. Available Request Methods (List of available data manipulation methods)
-4. Developer Guids (Run the server, contributions, etc.)
+4. Developer Guids (Run the server)
 
 You can go through each layer respectively and test on a local machine before deploying to a public server.
 
